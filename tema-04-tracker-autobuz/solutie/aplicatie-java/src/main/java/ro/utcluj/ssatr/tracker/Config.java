@@ -28,7 +28,7 @@ public class Config {
     public static final String MQTT_BROKER = envOrDefault(
             "MQTT_BROKER", "tcp://control.aut.utcluj.ro:11188");
     public static final String STUDENT = envOrDefault(
-            "STUDENT", "kadar-stefania");
+            "STUDENT", "alexfede03");
     public static final String DEVICE_ID = envOrDefault(
             "DEVICE_ID", "esp32-tracker");
 }
